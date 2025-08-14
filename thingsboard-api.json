@@ -16,7 +16,7 @@
     },
     "servers": [
         {
-            "url": "https://thingsboard.cloud",
+            "url": "https://flexiot.xlsmart.co.id",
             "description": "Generated server url"
         }
     ],
@@ -114780,7 +114780,7 @@
                     "cloudEndpoint": {
                         "type": "string",
                         "description": "Edge uses this cloud URL to activate and periodically check it's license",
-                        "example": "https://thingsboard.cloud"
+                        "example": "https://flexiot.xlsmart.co.id"
                     },
                     "version": {
                         "type": "integer",
@@ -115058,7 +115058,7 @@
                     "cloudEndpoint": {
                         "type": "string",
                         "description": "Edge uses this cloud URL to activate and periodically check it's license",
-                        "example": "https://thingsboard.cloud"
+                        "example": "https://flexiot.xlsmart.co.id"
                     },
                     "version": {
                         "type": "integer",
@@ -124123,7 +124123,7 @@
                     "baseUrl": {
                         "type": "string",
                         "description": "Base URL of ThingsBoard UI that should be accessible by Report Server.",
-                        "example": "https:thingsboard.cloud"
+                        "example": "https:flexiot.xlsmart.co.id"
                     },
                     "dashboardId": {
                         "type": "string",
